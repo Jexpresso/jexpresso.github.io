@@ -265,3 +265,7 @@ header .name img { height: 24px; width: auto; margin-right: 8px; vertical-align:
 
 /* home page figure shown whole instead of cropped */
 .intro-figures img.fit { object-fit: contain; background: #fff; }
+
+/* full-width animation under the home page figures */
+.wide-figure { margin: 14px 0 0; }
+.wide-figure img { display: block; width: 100%; border-radius: 3px; }
