@@ -262,3 +262,6 @@ header .name img { height: 24px; width: auto; margin-right: 8px; vertical-align:
 @media (max-width: 760px) {
   .videos { grid-template-columns: 1fr; }
 }
+
+/* home page figure shown whole instead of cropped */
+.intro-figures img.fit { object-fit: contain; background: #fff; }
