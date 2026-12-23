@@ -1,11 +1,11 @@
 # Jexpresso website
 
-Source for the [Jexpresso](https://github.com/smarras79/Jexpresso) website, live at
+Source for the [Jexpresso](https://github.com/Jexpresso/Jexpresso) website, live at
 https://jexpresso.github.io/
 
 This repository only holds the website. The solver is in
-[smarras79/Jexpresso](https://github.com/smarras79/Jexpresso) and the documentation is at
-https://smarras79.github.io/Jexpresso/dev/
+[Jexpresso/Jexpresso](https://github.com/Jexpresso/Jexpresso) and the documentation is at
+https://Jexpresso.github.io/Jexpresso/dev/
 
 ## Files
 
@@ -67,4 +67,4 @@ git push
 ## License
 
 Jexpresso is released under the
-[Apache License 2.0](https://github.com/smarras79/Jexpresso/blob/master/LICENSE.md).
+[Apache License 2.0](https://github.com/Jexpresso/Jexpresso/blob/master/LICENSE.md).

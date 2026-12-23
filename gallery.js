@@ -1,7 +1,7 @@
 // Gallery images. To add one, add a line to the right section below.
 // Images live in the assets folder of the main Jexpresso repository, unless the
 // name starts with "images/", which means the image is stored on this website.
-var base = "https://raw.githubusercontent.com/smarras79/Jexpresso/master/assets/";
+var base = "https://raw.githubusercontent.com/Jexpresso/Jexpresso/master/assets/";
 
 var images = {
   atmosphere: [
